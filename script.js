@@ -43,3 +43,16 @@ const timer=setInterval(()=>{
     },420);
   }
 },55);
+
+function openEmail(event) {
+    event.preventDefault();
+
+    const email = "ra93381@gmail.com";
+    const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${email}`;
+
+    window.location.href = `mailto:${email}`;
+
+    setTimeout(() => {
+        window.open(gmail, "_blank");
+    }, 1500);
+}
