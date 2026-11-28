@@ -2061,3 +2061,13 @@ img {
     margin-top: 7px !important;
   }
 }
+
+/* --- CV review additions --- */
+.project-stack{margin-top:14px;color:#5d7076;font:700 8px Orbitron;letter-spacing:1.6px;text-transform:uppercase}
+.education{background:#05090b}
+.edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:60px auto 0;max-width:1050px;text-align:left}
+.edu{padding:26px 22px;background:linear-gradient(145deg,#0a1518,#050708);border:1px solid #1c363e;box-shadow:8px 8px 0 #020405}
+.edu small{font:700 8px Orbitron;color:#00f5ff;letter-spacing:1.5px}
+.edu h3{font:800 19px Orbitron;margin:10px 0 8px;line-height:1.4}
+.edu p{color:#718087;font-size:12px;margin:0;line-height:1.8}
+@media (max-width:820px){.edu-grid{grid-template-columns:1fr}}
