@@ -2079,3 +2079,9 @@ img {
 /* Skill group labels (core stack vs toolbox) */
 .skill-group-label{max-width:1000px;margin:45px auto 14px;font:700 10px Orbitron;letter-spacing:2.5px;color:#00f5ff;text-align:center}
 .skills .skill-grid{margin-top:0}
+
+@media(min-width:901px){.project.mostakbal-project{grid-column:span 2}}
+
+/* UEBA-SIEM card: inline vector shot */
+.project-shot svg.shot-svg{width:100%;height:100%;display:block;transition:.6s}
+.project:hover .project-shot svg.shot-svg{transform:scale(1.045)}
