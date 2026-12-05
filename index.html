@@ -12,13 +12,7 @@
   <link rel="stylesheet" href="style.css">
 
   <!-- Load important images immediately -->
-  <link rel="preload" as="image" href="assets/profile.jpg" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/screenshots/ips.png" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/screenshots/nursing.png" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/screenshots/taekwondo.png" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/screenshots/wedding.png" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/screenshots/chatbot.png" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/screenshots/mostakbal-watan-courses.png" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/profile.webp" fetchpriority="high">
 
   <!-- No blocking loader: show the page immediately -->
   <style>
@@ -89,9 +83,9 @@
           <div class="photo-ring ring-one"></div><div class="photo-ring ring-two"></div>
           <div class="photo">
             <div class="photo-scan"></div>
-            <img src="assets/profile.jpg" alt="Ahmed Abo Rashed"
-                 loading="eager" decoding="async" fetchpriority="high"
-                 onerror="this.style.display='none';document.getElementById('photoFallback').classList.add('show')">
+            <img src="assets/profile.webp" width="800" height="1200" alt="Ahmed Abo Rashed"
+                
+                 onerror="this.style.display='none';document.getElementById('photoFallback').classList.add('show')" decoding="async" fetchpriority="high">
             <div id="photoFallback" class="photo-fallback">
               <strong>AR</strong><small>ADD YOUR PHOTO</small>
             </div>
@@ -131,7 +125,7 @@
         <div class="project-grid">
           <article class="project">
             <a class="project-shot" href="https://ahmedaborashed.github.io/AEGISPENTEST-demo/" target="_blank" rel="noopener">
-              <img src="assets/screenshots/aegispentest.png" alt="AEGISPENTEST screenshot" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
+              <img src="assets/screenshots/aegispentest.webp" width="1120" height="747" loading="eager" fetchpriority="high" decoding="async" alt="AEGISPENTEST screenshot" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
               <span class="shot-fallback">AEGISPENTEST</span><b>01</b>
             </a>
             <div class="project-info">
@@ -144,7 +138,7 @@
           </article>
           <article class="project">
             <a class="project-shot" href="https://ahmedaborashed.github.io/IPS-by-ML-demo/" target="_blank" rel="noopener">
-              <img src="assets/screenshots/ips.png" alt="IPS-by-ML screenshot" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
+              <img src="assets/screenshots/ips.webp" width="1120" height="770" loading="eager" fetchpriority="high" decoding="async" alt="IPS-by-ML screenshot" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
               <span class="shot-fallback">IPS / ML</span><b>02</b>
             </a>
             <div class="project-info">
@@ -157,7 +151,7 @@
           </article>
           <article class="project">
             <a class="project-shot" href="https://ahmedaborashed.github.io/UEBA-SIEM-demo/" target="_blank" rel="noopener">
-              <img src="assets/screenshots/ueba-siem.png" alt="UEBA-SIEM analyst console" loading="lazy">
+              <img src="assets/screenshots/ueba-siem.webp" width="900" height="500" loading="lazy" fetchpriority="low" decoding="async" alt="UEBA-SIEM analyst console">
               <b>03</b>
             </a>
             <div class="project-info">
@@ -170,7 +164,7 @@
           </article>
           <article class="project">
             <a class="project-shot" href="https://ahmedaborashed.github.io/Nursing-Room-Project-demo/" target="_blank" rel="noopener">
-              <img src="assets/screenshots/nursing.png" alt="Nursing Room Project screenshot" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
+              <img src="assets/screenshots/nursing.webp" width="1120" height="770" loading="lazy" fetchpriority="low" decoding="async" alt="Nursing Room Project screenshot" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
               <span class="shot-fallback">NURSING</span><b>04</b>
             </a>
             <div class="project-info">
@@ -183,7 +177,7 @@
           </article>
           <article class="project">
             <a class="project-shot" href="https://ahmedaborashed.github.io/Taekwondo-Academy-System-demo/" target="_blank" rel="noopener">
-              <img src="assets/screenshots/taekwondo.png" alt="Taekwondo Academy System screenshot" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
+              <img src="assets/screenshots/taekwondo.webp" width="1120" height="770" loading="lazy" fetchpriority="low" decoding="async" alt="Taekwondo Academy System screenshot" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
               <span class="shot-fallback">ACADEMY</span><b>05</b>
             </a>
             <div class="project-info">
@@ -196,7 +190,7 @@
           </article>
           <article class="project">
             <a class="project-shot" href="https://ahmedaborashed.github.io/invitation-wedding/" target="_blank" rel="noopener">
-              <img src="assets/screenshots/wedding.png" alt="Wedding Invitation screenshot" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
+              <img src="assets/screenshots/wedding.webp" width="1120" height="770" loading="lazy" fetchpriority="low" decoding="async" alt="Wedding Invitation screenshot" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
               <span class="shot-fallback">WEDDING</span><b>06</b>
             </a>
             <div class="project-info">
@@ -209,7 +203,7 @@
           </article>
           <article class="project">
             <a class="project-shot" href="https://ahmedaborashed.github.io/chatbot-demo/" target="_blank" rel="noopener">
-              <img src="assets/screenshots/chatbot.png" alt="Chatbot screenshot" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
+              <img src="assets/screenshots/chatbot.webp" width="1120" height="770" loading="lazy" fetchpriority="low" decoding="async" alt="Chatbot screenshot" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
               <span class="shot-fallback">AI CHAT</span><b>07</b>
             </a>
             <div class="project-info">
@@ -222,7 +216,7 @@
           </article>
           <article class="project mostakbal-project">
             <a class="project-shot" href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/" target="_blank" rel="noopener">
-              <img src="assets/screenshots/mostakbal-watan-courses.png" alt="Mostakbal Watan Courses screenshot" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
+              <img src="assets/screenshots/mostakbal-watan-courses.webp" width="1120" height="770" loading="lazy" fetchpriority="low" decoding="async" alt="Mostakbal Watan Courses screenshot" onerror="this.style.display='none';this.parentElement.classList.add('empty')">
               <span class="shot-fallback">MOSTAKBAL WATAN<br>COURSES</span><b>08</b>
             </a>
             <div class="project-info">
