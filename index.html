@@ -14,7 +14,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 
   <!-- Load important images immediately -->
   <link rel="preload" as="image" href="assets/profile.webp" fetchpriority="high">
@@ -45,12 +45,15 @@
       <a href="#education">EDUCATION</a>
       <a href="#contact">CONTACT</a>
     </nav>
-    <a class="nav-cta" href="https://github.com/ahmedaborashed" target="_blank" rel="noopener">GITHUB ↗</a>
+    <div class="nav-ctas">
+      <a class="nav-cta" href="https://ahmed-aborashed.vercel.app" target="_blank" rel="noopener">PORTFOLIO ↗</a>
+      <a class="nav-cta" href="https://github.com/ahmedaborashed" target="_blank" rel="noopener">GITHUB ↗</a>
+    </div>
     <button class="menu" aria-label="Open menu">☰</button>
   </header>
 
   <div class="mobile-menu">
-    <a href="#about">ABOUT</a><a href="#projects">PROJECTS</a><a href="#skills">SKILLS</a><a href="#education">EDUCATION</a><a href="#contact">CONTACT</a>
+    <a href="#about">ABOUT</a><a href="#projects">PROJECTS</a><a href="#skills">SKILLS</a><a href="#education">EDUCATION</a><a href="#contact">CONTACT</a><a href="https://ahmed-aborashed.vercel.app" target="_blank" rel="noopener">PORTFOLIO ↗</a>
   </div>
 
   <main>
@@ -71,7 +74,7 @@
         <p class="lead reveal-text">I build real-world digital products with a developer mindset and a security-first approach — from interface to backend, database and deployment.</p>
 
         <div class="hero-actions reveal-text">
-          <a class="btn primary" href="assets/Ahmed-Abo-Rashed-CV.pdf" download="Ahmed-Abo-Rashed-CV.pdf">DOWNLOAD CV <span>↓</span></a>
+          <a class="btn primary" href="assets/Ahmed-Abo-Rashed-CV.pdf?v=2" download="Ahmed-Abo-Rashed-CV.pdf">DOWNLOAD CV <span>↓</span></a>
           <a class="btn secondary" href="#projects">VIEW MY WORK <span>→</span></a>
           <a class="btn secondary" href="https://ar-sysworks.vercel.app" target="_blank" rel="noopener">READY-MADE SYSTEMS <span>↗</span></a>
           <a class="btn secondary" href="https://wa.me/201020084862" target="_blank" rel="noopener">WHATSAPP ↗</a>
@@ -334,15 +337,16 @@
         <div class="contact-list">
           <a href="https://wa.me/201020084862" target="_blank" rel="noopener"><span>WHATSAPP</span><b>+20 102 008 4862 ↗</b></a>
           <a href="mailto:ra93381@gmail.com" onclick="openEmail(event)"><span>EMAIL</span><b>Send Email ↗</b></a>
+          <a href="https://ahmed-aborashed.vercel.app" target="_blank" rel="noopener"><span>PORTFOLIO</span><b>ahmed-aborashed.vercel.app ↗</b></a>
           <a href="https://github.com/ahmedaborashed" target="_blank" rel="noopener"><span>GITHUB</span><b>@ahmedaborashed ↗</b></a>
           <a id="linkedin-link" href="#" target="_blank" rel="noopener" hidden><span>LINKEDIN</span><b>LinkedIn ↗</b></a>
-          <a href="assets/Ahmed-Abo-Rashed-CV.pdf" download="Ahmed-Abo-Rashed-CV.pdf"><span>RESUME</span><b>Download CV (PDF) ↓</b></a>
+          <a href="assets/Ahmed-Abo-Rashed-CV.pdf?v=2" download="Ahmed-Abo-Rashed-CV.pdf"><span>RESUME</span><b>Download CV (PDF) ↓</b></a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer><span>AHMED ABO RASHED</span><span>AI · CYBERSECURITY · DEVELOPMENT</span><span>© 2026</span></footer>
+  <footer><span>AHMED ABO RASHED</span><span>AI · CYBERSECURITY · DEVELOPMENT</span><a class="foot-link" href="https://ahmed-aborashed.vercel.app" target="_blank" rel="noopener">PORTFOLIO ↗</a><span>© 2026</span></footer>
   <script src="script.js"></script>
 </body>
 </html>

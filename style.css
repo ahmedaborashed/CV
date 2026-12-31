@@ -78,6 +78,11 @@ body:before {
 .nav nav a:hover {
   color:#00f5ff
 }
+.nav-ctas {
+  display:flex;
+  align-items:center;
+  gap:10px
+}
 .nav-cta {
   border:1px solid #27454d;
   border-radius:30px;
@@ -2111,3 +2116,13 @@ img {
 .skills .skill-grid.core-stack-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:900px){.skills .skill-grid.core-stack-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.skills .skill-grid.core-stack-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* portfolio link: same weight as the rest of the footer, cyan on hover */
+footer .foot-link {
+  color:#7e9298;
+  text-decoration:none;
+  font:600 10px Orbitron;
+  letter-spacing:2px;
+  transition:color .2s ease
+}
+footer .foot-link:hover { color:#00f5ff }
